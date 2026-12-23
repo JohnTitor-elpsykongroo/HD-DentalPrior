@@ -1,0 +1,8 @@
+# Reference environment: Python 3.11.9, Windows x64.
+# On the research server, use the existing torch 2.7.1+cu128 build.
+numpy==1.26.4
+scipy==1.15.3
+torch==2.7.1
+# Preprocessing and high-resolution contact analysis.
+trimesh==5.2.5
+meshlib-core==3.2.0.75
